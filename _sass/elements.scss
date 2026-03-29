@@ -6,14 +6,14 @@
    Rules
    ========================================================================== */
 
-hr { 
-	display: block; 
-	margin: 1em 0; 
-	padding: 0;
-	height: 1px; 
-	border: 0; 
-	border-top: 1px solid #ccc;
-	border-bottom: 1px solid #fff; 
+hr {
+  display: block;
+  margin: 1em 0;
+  padding: 0;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #fff;
 }
 
 /* 
@@ -21,51 +21,51 @@ hr {
    ========================================================================== */
 
 figure {
-	margin-bottom: mixins.$indent-var;
+  margin-bottom: mixins.$indent-var;
 }
 
 article img {
-	max-width: 100%;
-	height: auto;
-	border-width: 0; 
-	vertical-align: middle; 
-	-ms-interpolation-mode: bicubic; 
+  max-width: 100%;
+  height: auto;
+  border-width: 0;
+  vertical-align: middle;
+  -ms-interpolation-mode: bicubic;
 }
 
 svg:not(:root) {
-		overflow: hidden; 
+  overflow: hidden;
 }
 
 /* 2 images of equal dimensions in a row */
 
 .half {
-	@include grid.container;
-	@include mixins.clearfix;
-	@media #{variables.$micro} {
-		img {
-			@include grid.grid(12,6);
-		}
+  @include grid.container;
+  @include mixins.clearfix;
+  @media #{variables.$micro} {
+    img {
+      @include grid.grid(12, 6);
+    }
 
-		figcaption {
-			@include grid.grid(12,12);
-		}
-	}
+    figcaption {
+      @include grid.grid(12, 12);
+    }
+  }
 }
 
 /* 3 images of equal dimensions in a row */
 
 .third {
-	@include grid.container;
-	@include mixins.clearfix;
-	@media #{variables.$micro} {
-		img {
-			@include grid.grid(12,4);
-		}
+  @include grid.container;
+  @include mixins.clearfix;
+  @media #{variables.$micro} {
+    img {
+      @include grid.grid(12, 4);
+    }
 
-		figcaption {
-			@include grid.grid(12,12);
-		}
-	}
+    figcaption {
+      @include grid.grid(12, 12);
+    }
+  }
 }
 
 /* 
@@ -173,11 +173,11 @@ svg:not(:root) {
    ========================================================================== */
 
 .well {
-	min-height: 20px;
-	padding: 19px;
-	margin-bottom: 20px;
-	background-color: #f5f5f5;
-	border: 1px solid #e3e3e3;
-	@include mixins.rounded(4px);
-	@include mixins.box-shadow(inset 0 1px 1px rgba(0, 0, 0, 0.05));
+  min-height: 20px;
+  padding: 19px;
+  margin-bottom: 20px;
+  background-color: #f5f5f5;
+  border: 1px solid #e3e3e3;
+  @include mixins.rounded(4px);
+  @include mixins.box-shadow(inset 0 1px 1px rgba(0, 0, 0, 0.05));
 }

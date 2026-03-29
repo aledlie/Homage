@@ -1,7 +1,7 @@
-@use "sass:color";
-@use "variables";
-@use "mixins";
-@use "grid";
+@use 'sass:color';
+@use 'variables';
+@use 'mixins';
+@use 'grid';
 
 /* ==========================================================================
    Typography
@@ -11,59 +11,64 @@
    Headings
    ========================================================================== */
 
-h1, h2, h3, h4, h5, h6 {
-	font-family: variables.$heading-font;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: variables.$heading-font;
 }
 
 h1 {
-	@include mixins.font-size(32);
+  @include mixins.font-size(32);
 }
 
 h2 {
-	@include mixins.font-size(28);
+  @include mixins.font-size(28);
 }
 
 h3 {
-	@include mixins.font-size(24);
+  @include mixins.font-size(24);
 }
 
 h4 {
-	@include mixins.font-size(18);
+  @include mixins.font-size(18);
 }
 
 h5 {
-	@include mixins.font-size(16);
+  @include mixins.font-size(16);
 }
 
 h6 {
-	@include mixins.font-size(14);
+  @include mixins.font-size(14);
 }
 
 /* 
    Links
    ========================================================================== */
 
-a { 
-	text-decoration: none;
-	color: variables.$link-color; 
+a {
+  text-decoration: none;
+  color: variables.$link-color;
 
-	&:visited { 
-		color: variables.$linkcolorvisited; 
-	}
+  &:visited {
+    color: variables.$linkcolorvisited;
+  }
 
-	&:hover { 
-		color: variables.$linkcolorhover; 
-	}
+  &:hover {
+    color: variables.$linkcolorhover;
+  }
 
-	&:focus { 
-		outline: thin dotted; 
-		color: variables.$linkcolorfocus;
-	}
+  &:focus {
+    outline: thin dotted;
+    color: variables.$linkcolorfocus;
+  }
 
-	&:hover, 
-	&:active { 
-		outline: 0; 
-	}
+  &:hover,
+  &:active {
+    outline: 0;
+  }
 }
 
 /* 
@@ -71,11 +76,11 @@ a {
    ========================================================================== */
 
 figcaption {
-	padding-top: 10px;
-	@include mixins.font(14);
+  padding-top: 10px;
+  @include mixins.font(14);
 
-	line-height: 1.3;
-	color: color.adjust(variables.$text-color, $lightness: 10%);
+  line-height: 1.3;
+  color: color.adjust(variables.$text-color, $lightness: 10%);
 }
 
 /* 
@@ -83,29 +88,29 @@ figcaption {
    ========================================================================== */
 
 .image-credit {
-	@include grid.grid(12,10);
-	@include grid.prefix(12,1);
-	@include grid.suffix(12,1);
+  @include grid.grid(12, 10);
+  @include grid.prefix(12, 1);
+  @include grid.suffix(12, 1);
 
-	display: block;
-	text-align: right;
-	@include mixins.font(12);
+  display: block;
+  text-align: right;
+  @include mixins.font(12);
 
-	line-height: 1.3;
-	font-style: italic;
-	color: color.adjust(variables.$text-color, $lightness: 30%);
-	@media #{variables.$small} {
-		@include grid.grid(12,9);
-		@include grid.prefix(12,0);
-		@include grid.suffix(12,0);
-	}
-	@media #{variables.$x-large} {
-		@include grid.grid(12,8.5);
-	}
+  line-height: 1.3;
+  font-style: italic;
+  color: color.adjust(variables.$text-color, $lightness: 30%);
+  @media #{variables.$small} {
+    @include grid.grid(12, 9);
+    @include grid.prefix(12, 0);
+    @include grid.suffix(12, 0);
+  }
+  @media #{variables.$x-large} {
+    @include grid.grid(12, 8.5);
+  }
 
-	a {
-		color: color.adjust(variables.$text-color, $lightness: 30%);
-	}
+  a {
+    color: color.adjust(variables.$text-color, $lightness: 30%);
+  }
 }
 
 /* 
@@ -113,14 +118,14 @@ figcaption {
    ========================================================================== */
 
 .notice {
-	margin-top: 1.5em;
-	padding: .5em 1em;
-	text-indent: 0;
-	@include mixins.font-rem(14);
+  margin-top: 1.5em;
+  padding: 0.5em 1em;
+  text-indent: 0;
+  @include mixins.font-rem(14);
 
-	background-color: variables.$body-color;
-	border: 1px solid color.adjust(variables.$body-color,$lightness: -20%);
-	@include mixins.rounded(3px);
+  background-color: variables.$body-color;
+  border: 1px solid color.adjust(variables.$body-color, $lightness: -20%);
+  @include mixins.rounded(3px);
 }
 
 /* 
@@ -128,11 +133,11 @@ figcaption {
    ========================================================================== */
 
 blockquote {
-	margin-left: -28px;
-	padding-left: 20px;
-	border-left: 8px solid variables.$border-color;
-	font-family: variables.$alt-font;
-	font-style: italic;
+  margin-left: -28px;
+  padding-left: 20px;
+  border-left: 8px solid variables.$border-color;
+  font-family: variables.$alt-font;
+  font-style: italic;
 }
 
 /* 
@@ -140,10 +145,12 @@ blockquote {
    ========================================================================== */
 
 .footnotes {
-	ol, li, p {
-		margin-bottom: 0;
-		@include mixins.font-rem(14);
-	}
+  ol,
+  li,
+  p {
+    margin-bottom: 0;
+    @include mixins.font-rem(14);
+  }
 }
 
 /* 
@@ -151,43 +158,47 @@ blockquote {
    ========================================================================== */
 
 p {
-	margin: 0 0 mixins.$indent-var;
+  margin: 0 0 mixins.$indent-var;
 
-	// sibling indentation
+  // sibling indentation
   @if variables.$paragraph-indent == true {
     & + p {
-			text-indent: mixins.$indent-var;
-			margin-top: -(mixins.$indent-var);
-		}
-	}
+      text-indent: mixins.$indent-var;
+      margin-top: -(mixins.$indent-var);
+    }
+  }
 }
 
 /* 
    Code snippets
    ========================================================================== */
 
-tt, code, kbd, samp, pre {
-	font-family: variables.$code-font;
+tt,
+code,
+kbd,
+samp,
+pre {
+  font-family: variables.$code-font;
 }
 
 p,
-li { 
-	code {
-		@include mixins.font-rem(12);
+li {
+  code {
+    @include mixins.font-rem(12);
 
-		line-height: 1.5;
-		white-space: nowrap;
-		margin: 0 2px;
-		padding: 0 5px;
-		border: 1px solid color.adjust(variables.$black, $lightness: 90%);
-		background-color: #efefef;
-		@include mixins.rounded(3px);
-	}
+    line-height: 1.5;
+    white-space: nowrap;
+    margin: 0 2px;
+    padding: 0 5px;
+    border: 1px solid color.adjust(variables.$black, $lightness: 90%);
+    background-color: #efefef;
+    @include mixins.rounded(3px);
+  }
 }
 
 pre {
-	@include mixins.font-rem(12);
+  @include mixins.font-rem(12);
 
-	line-height: 1.5;
-	overflow-x: auto;
+  line-height: 1.5;
+  overflow-x: auto;
 }

@@ -1,4 +1,4 @@
-@use "sass:color";
+@use 'sass:color';
 @use 'variables' as *;
 @use 'mixins' as *;
 
@@ -10,16 +10,16 @@
    Selection
    ========================================================================== */
 
-::selection { 
-	background-color: color.adjust($basecolor, $lightness: 65%); 
-	color: $basecolor; 
-	text-shadow: none; 
-}  	
+::selection {
+  background-color: color.adjust($basecolor, $lightness: 65%);
+  color: $basecolor;
+  text-shadow: none;
+}
 
-::selection { 
-	background-color: color.adjust($basecolor, $lightness: 65%); 
-	color: $basecolor; 
-	text-shadow: none; 
+::selection {
+  background-color: color.adjust($basecolor, $lightness: 65%);
+  color: $basecolor;
+  text-shadow: none;
 }
 
 /* 
@@ -28,54 +28,68 @@
 
 /* Capitalize */
 .all-caps {
-	text-transform: uppercase;
+  text-transform: uppercase;
 }
 
 /* Float left */
 .pull-left {
-	float: left;
+  float: left;
 }
 
 /* Float right */
 .pull-right {
-	float: right;
+  float: right;
 }
 
 .image-pull-right {
-	float: right;
-	margin-top: 0;
+  float: right;
+  margin-top: 0;
 }
 
 /* Clearfix */
 .clearfix {
-	*zoom: 1;
+  *zoom: 1;
 
-	&::before,
-	&::after {
-		display: table;
-	    content: "";
-	}
+  &::before,
+  &::after {
+    display: table;
+    content: '';
+  }
 
-	&::after {
-		clear: both;
-	}
+  &::after {
+    clear: both;
+  }
 }
 
 /* Remove bullets and indentation from list */
 .unstyled-list {
-	list-style: none;
-	margin-left: 0;
-	padding-left: 0;
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
 
-	li {
-		list-style-type: none;
-	}
+  li {
+    list-style-type: none;
+  }
 }
 
 /* 
    Global transition
    ========================================================================== */
 
-b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a {
-	@include transition(all .2s ease);
+b,
+i,
+strong,
+em,
+blockquote,
+p,
+q,
+span,
+figure,
+img,
+h1,
+h2,
+header,
+input,
+a {
+  @include transition(all 0.2s ease);
 }
